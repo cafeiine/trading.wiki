@@ -1,0 +1,1 @@
+![IG_Connext__DailyWinLoss](https://github.com/cafeiine/trading/assets/126119622/1f72fbc6-c791-446a-9c10-47954b8e5927)
